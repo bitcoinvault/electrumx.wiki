@@ -427,6 +427,13 @@ Return an ordered list of UTXOs sent to a script hash.
 
     The output's value in minimum coin units (satoshis).
 
+  * *spent_height*
+
+    The integer height of the block the output was locked by transaction alert.
+    ``0`` if the output is ready to spent.
+    ``>0`` if the output is locked by transaction alert (unable to spent) - alert outgoing.
+    ``<0`` if the output is going to be created by transaction alert (unable to spent) - alert incoming.
+
 **Result Example**
 
 ::
@@ -436,13 +443,15 @@ Return an ordered list of UTXOs sent to a script hash.
       "tx_pos": 0,
       "value": 45318048,
       "tx_hash": "9f2c45a12db0144909b5db269415f7319179105982ac70ed80d76ea79d923ebf",
-      "height": 437146
+      "height": 437146,
+      "spent_height": 437200
     },
     {
       "tx_pos": 0,
       "value": 919195,
       "tx_hash": "3d2290c93436a3e964cfc2f0950174d8847b1fbe3946432c4784e168da0f019f",
-      "height": 441696
+      "height": 441696,
+      "spent_height": 441800
     }
   ]
 
