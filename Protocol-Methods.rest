@@ -333,12 +333,12 @@ Return the confirmed and unconfirmed history of a :ref:`script hash
     {
       "height": 200004,
       "tx_hash": "acc3758bd2a26f869fcc67d48ff30b96464d476bca82c1cd6656e7d506816412",
-      "tx_type": 'NONVAULT'
+      "tx_type": "NONVAULT"
     },
     {
       "height": 215008,
       "tx_hash": "f3e1bf48975b8d6060a9de8884296abb80be618dc00ae3cb2f6cee3085e09403",
-      "tx_type": 'ALERT_CONFIRMED'
+      "tx_type": "ALERT_CONFIRMED"
     }
   ]
 
@@ -349,7 +349,7 @@ Return the confirmed and unconfirmed history of a :ref:`script hash
       "fee": 20000,
       "height": 0,
       "tx_hash": "9fbed79a1e970343fcd39f4a2d830a6bde6de0754ed2da70f489d0303ed558ec",
-      "tx_type": 'ALERT_PENDING'
+      "tx_type": "ALERT_PENDING"
     }
   ]
 
@@ -398,7 +398,7 @@ hashes>`.
       "tx_hash": "45381031132c57b2ff1cbe8d8d3920cf9ed25efd9a0beb764bdb2f24c7d1c7e3",
       "height": 0,
       "fee": 24310,
-      "tx_type": 'ALERT_PENDING'
+      "tx_type": "ALERT_PENDING"
     }
   ]
 
